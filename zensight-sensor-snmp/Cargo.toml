@@ -26,7 +26,7 @@ json5.workspace = true
 # SNMP client — pure Rust (tokio, v1/v2c/v3 USM, GETBULK, tooBig recovery).
 # Pre-1.0: pinned exactly. The `agent` feature (in-process test agent) is
 # dev-only so the release binary stays lean.
-async-snmp = { version = "=0.18.1", default-features = false, features = ["crypto-rustcrypto", "mib"] }
+async-snmp = { version = "=0.19.0", default-features = false, features = ["crypto-rustcrypto", "mib"] }
 bytes = "1"
 
 toml.workspace = true
@@ -37,7 +37,7 @@ rand = "0.10"
 zenkey.workspace = true
 
 [dev-dependencies]
-async-snmp = { version = "=0.18.1", features = ["agent"] }
+async-snmp = { version = "=0.19.0", features = ["agent"] }
 tempfile.workspace = true
 
 # =============================================================================
